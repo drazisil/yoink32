@@ -1,0 +1,9 @@
+# Changes here will be overwritten by Copier. Do not edit manually.
+_commit: v0.2.21
+_src_path: gh:jlevy/simple-modern-uv
+package_author_email: drazi@duck.com
+package_author_name: Molly Draven
+package_description: changeme
+package_github_org: drazisil
+package_module: yoink32
+package_name: yoink32
